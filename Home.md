@@ -1,12 +1,12 @@
 Welcome to the MMAudioUndVideo wiki!
 
-Dies ist das Wiki zum Semesterprojekt der Gruppe 2 des Kurses Audio-Video-Technik im WiSe 20/21.
+This wiki provides information about the semester project of group 2 of the course "Audio-Video-Technik" during winter semester 2020/2021.
 
-## Inhalt
- 1. [Konzept & Papierprototyp](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/Konzept-&-Papierprototyp)
- 2. [Anleitungen](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/Anleitungen)
- 3. [Projektorganisation](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/Projektorganisation)
+## content
+ 1. [concept & paper prototype](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/concept-&-paper-prototype)
+ 2. [installation guide & user manual](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/Installation-Guide-&-User-Manual)
+ 3. [project organization](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/project-organization)
  4. UI/UX
- 5. [technische Projektbeschreibung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/technische-Projektbeschreibung)
- 6. Entwicklungsverlauf
+ 5. [technical project description](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/technical-project-description)
+ 6. development process
 
