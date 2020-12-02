@@ -11,5 +11,3 @@
 3. drag & drop videos into the video track & audio into the audio track (any order!)
 4. apply filters by dragging & dropping them from the filter area into the filter track
 5. play your video, start and stop it as you like, change the volume, jump forward & backward or to the beginning/end!
-
-Translated with www.DeepL.com/Translator (free version)
