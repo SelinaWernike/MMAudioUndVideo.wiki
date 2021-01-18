@@ -8,9 +8,10 @@
 * drag & drop of audio/video/filter into corresponding track
 * basic video functions (start/stop, forward/back, to start/end, loop off/on)
 * play several videos in a row
-* Play video & audio simultaneously
-* Apply filters to video (red, green, blue, sepia, black and white, inverted colors, chromakeying)
+* play video & audio simultaneously
+* apply filters to video (red, green, blue, sepia, black and white, inverted colors, chromakeying)
 * change order of videos/audios/filters on track
+* adjust start and end times of video, audio and filters
 
 ## Architecture
 [Diagram]
