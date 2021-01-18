@@ -6,12 +6,13 @@
 ## Main features
 * file upload
 * drag & drop of audio/video/filter into corresponding track
-* basic video functions (start/stop, forward/back, to start/end, loop off/on)
+* basic video functions (start/stop, forward/back, previous/next video, to start, loop off/on)
 * play several videos in a row
 * play video & audio simultaneously
 * apply filters to video (red, green, blue, sepia, black and white, inverted colors, chromakeying)
 * change order of videos/audios/filters on track
 * adjust start and end times of video, audio and filters
+* save video creation as file
 
 ## Architecture
 [Diagram]
