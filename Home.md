@@ -31,13 +31,10 @@ In the user interface, the video is literally the center of attention - the vide
 
 ## 4. installation guide
 **Requirement:** [node.js](https://nodejs.org/en/) needs to be installed
-1. go to the main page of this repository ([Link](https://github.com/SelinaWernike/MMAudioUndVideo))
-2. download the repository as zip
-3. unzip the zip
-4. open a command window
-5. navigate to folder with unzipped files
-6. "npm install" to download dependencies
-7. "npm start" to start the application on local host
+1. open a command window and navigate to a folder you want to clone the repository to.
+2. `git clone https://github.com/SelinaWernike/MMAudioUndVideo.git`
+3. `npm install`
+4. `npm start`
 
 ## 5. user manual
 **Starting point:** you started the application with "npm start".
