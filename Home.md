@@ -1,6 +1,6 @@
 Welcome to the MMAudioUndVideo wiki!
 
-This wiki provides information about the semester project of group 2 of the course "Audio-Video-Technik" during winter semester 2020/2021. This page is also available in [German]().
+This wiki provides information about the semester project of group 2 of the course "Audio-Video-Technik" during winter semester 2020/2021. This page is also available in [German](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki).
 
 ## content
  1. [concept](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#1-concept) 
@@ -16,12 +16,12 @@ We wanted to deal more with the "video" part of the audio-video course and thus 
 ## 2. prototypes
 <details><summary>image</summary>
 <img src="https://user-images.githubusercontent.com/40630721/100541714-f46f5000-3245-11eb-8856-b60269ffe670.jpg" width="800"/></details>
-In this **paper prototype** you can see the central video field at the top center, at the bottom of which there are icons to control the video (volume control, go to the beginning, rewind, play/pause, fast forward, go to the end of the video, repeat on/off). To the left of the video field you can see the list of selected audio and video files. You can upload more by pressing the "+" next to "Files" and selecting files from the local storage. To the right of the video field there is the list of selected color filters that you can also add by pressing "+" (the "+" in this case opens a predefined list). You can drag and drop the selected audio/video/filter elements to the corresponding tracks in the lower half of the image. If you don't want the elements on the current track anymore, you can drag them to the area with the trash can icon and delete them that way.
+In this paper prototype you can see the central video field at the top center, at the bottom of which there are icons to control the video (volume control, go to the beginning, rewind, play/pause, fast forward, go to the end of the video, repeat on/off). To the left of the video field you can see the list of selected audio and video files. You can upload more by pressing the "+" next to "Files" and selecting files from the local storage. To the right of the video field there is the list of selected color filters that you can also add by pressing "+" (the "+" in this case opens a predefined list). You can drag and drop the selected audio/video/filter elements to the corresponding tracks in the lower half of the image. If you don't want the elements on the current track anymore, you can drag them to the area with the trash can icon and delete them that way.
 
 This paper prototype already had many of the ideas that we included in the final UI. We discarded the "+" option for the filters, as this was an unnecessary extra step - now, all selectable filters are directly inside the filter list and drag&drop-able into the effect track. We also discarded the trash can area, as it took up too much space for a function that can be displayed with a simple "X" at the respective element to be deleted.
 
 <details><summary>image</summary><img src="https://user-images.githubusercontent.com/40630721/100541730-0cdf6a80-3246-11eb-96eb-5c7fc9297635.png" width="800"/></details>
-This **alternate mockup** follows an earlier approach in which only two videos could be cut together. The bottom half of the layout is primarily taken up by the video fields of the two videos to be cut together, and there is only one track at the very bottom, where the parts of the two source videos are shown as colored bars. The filters have the same position in the layout, but follow a different concept, they are displayed as a graph.
+This alternate mockup follows an earlier approach in which only two videos could be cut together. The bottom half of the layout is primarily taken up by the video fields of the two videos to be cut together, and there is only one track at the very bottom, where the parts of the two source videos are shown as colored bars. The filters have the same position in the layout, but follow a different concept, they are displayed as a graph.
 
 ## 3. user interface
 <details><summary>image</summary><img src="https://user-images.githubusercontent.com/40630721/105575196-2692bf00-5d6a-11eb-9845-4a2b307e03a5.png" width="800"/></details>
