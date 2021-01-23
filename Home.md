@@ -41,7 +41,7 @@ In the user interface, the video is literally the center of attention - the vide
 1. uploading videos/audios
 <br/>Press the text "+ Video/Audio hinzufügen:" (add video/audio) in the upper left corner, and select any number of video and audio files in the selection dialog that opens. These will appear as a list below the text field after confirming the selection.
 2. dragging videos/audios onto track
-<br/>To place a video or audio element on a track, drag&drop it from the list to the correspondingly labeled track (navigate the mouse over a video or audio element and press the left mouse button. Hold down the mouse button and drag the element to the track in the lower half of the screen. Then release the mouse button).
+<br/>To place a video or audio element on a track, drag&drop it from the list to the correspondingly labeled track (navigate the mouse over a video or audio element and press the left mouse button. Hold down the mouse button and drag the element to the track in the lower half of the screen. Then release the mouse button). The insert position is determined by the drop position on the track.
 3. dragging effect onto track
 <br/>To drag an effect onto a track, drag&drop it from the effect list onto the effect track. If you want to apply a color filter, you can set the color beforehand by clicking on the button to the right of the filter in the list. In case of a ChromaKeying filter you can set the color to be made transparent and select an image to be displayed as a background in the transparent area by clicking the icon to the right of the color button.
 4. adjusting length of video and/or audio
@@ -49,9 +49,9 @@ In the user interface, the video is literally the center of attention - the vide
 5. adjusting the effect length
 <br/>You can adjust the length of an effect element by moving the red highlighted borders to the left or right while holding down the left mouse button.
 6. watching the compiled video
-<br/>You can play the video by pressing the triangular Play button below the video field. If you click the button again, the video will pause. The square button to the left of the play button stops the video and resets it to the beginning. The double triangles to the left and right respectively are used to jump back and forward a few seconds. The double triangles with a line are used to jump forward or back by a whole video element. The icon with the two arrows forming a circle turns on or off the looping of the video.
+<br/>You can play the video by pressing the triangular Play button below the video field. If you click the button again, the video will pause. The square button to the left of the play button stops the video and resets it to the beginning. The double triangles to the left and right respectively are used to jump back and forward a few seconds. The double triangles with a line are used to jump forward or back by a whole video element. You can also jump to specific videos by clicking on the videos on the track. Swapping the position of videos, effects and audio on the track is possible with Drag&Drop. The icon with the two arrows forming a circle turns on or off the looping of the video.
 7. saving!
-<br/>If you are satisfied with your video creation, you can save it with the floppy disk icon on the far left in the icon row below the video field. This will take a while!
+<br/>If you are satisfied with your video creation, you can save it with the floppy disk icon on the far left in the icon row below the video field. This will take a while (same time as watching it normally)!
 
 ## 6. technical project description
 technologies used: [to be edited]
