@@ -31,13 +31,10 @@ Farblich wurde sich primär für dunkle Grautöne entschieden, mit hellem Grau f
 
 ## 4. Installationsanleitung
 **Voraussetzung:** [node.js](https://nodejs.org/de/) muss installiert sein
-1. gehe zur Hauptseite dieses GitHub-Repositiorys ([Link](https://github.com/SelinaWernike/MMAudioUndVideo))
-2. downloade das Repository als Zip
-3. Unzippe das Zip 
-4. Ein Command-Fenster öffnen
-5. In Ordner mit entzippten Dateien navigieren
-6. „npm install“, um die Abhängigkeiten herunterzuladen
-7.  „npm start“, um die Anwendung auf dem local host zu starten
+1. Öffne ein command-Fenster und navigiere zu dem Ordner, in den du das Repository clonen willst.
+2. `git clone https://github.com/SelinaWernike/MMAudioUndVideo.git`
+3. `npm install`
+4. `npm start`
 
 ## 5. Bedienungsanleitung
 **Ausgangspunkt:** man hat die Anwendung mit „npm start“ gestartet.
