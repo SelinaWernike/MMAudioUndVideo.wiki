@@ -1,14 +1,14 @@
 Willkommen im MMAudioUndVideo-Wiki!
 
-Dieses Wiki bietet Informationen über das Semesterprojekt der Gruppe 2 des Kurses "Audio-Video-Technik" im Wintersemester 2020/2021. Diese Seite ist auch in [Englisch](https://github.com/SelinaWernike/MMAudioUndVideo/wik) verfügbar.
+Dieses Wiki bietet Informationen über das Semesterprojekt der Gruppe 2 des Kurses "Audio-Video-Technik" im Wintersemester 2020/2021. Diese Seite ist auch in [Englisch](https://github.com/SelinaWernike/MMAudioUndVideo/wiki) verfügbar.
 
 ## Inhalt
- 1. [Konzept](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#1-concept) 
- 2. [Prototypen](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#2-prototypes)
- 3. [User Interface](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#3-user-interface)
- 4. [Installationsanleitung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#4-installation-guide)
- 5. [Bedienungsanleitung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#5-user-manual)
- 6. [Technische Projektbeschreibung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki#6-technical-project-description)
+ 1. [Konzept](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#1-konzept) 
+ 2. [Prototypen](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#2-prototypen)
+ 3. [User Interface](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#3-user-interface)
+ 4. [Installationsanleitung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#4-installationsanleitung)
+ 5. [Bedienungsanleitung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#5-bedienungsanleitung)
+ 6. [Technische Projektbeschreibung](https://github.com/SelinaWernike/MMAudioUndVideo/wiki/german-wiki#6-technische-projektbeschreibung)
 
 ## 1. Konzept
 Wir wollten uns eher mit dem „Video“-Teil des Audio-Video-Kurses beschäftigen und haben uns dementsprechend für eine VJ-Anwendung entschieden. Unser Ziel war es, eine Anwendung zu entwickeln, mit der man mehrere Videos zusammenschneiden kann. Zudem sollte man sie mit Audio und Bildfiltern unterlegen können.
