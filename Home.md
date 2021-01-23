@@ -48,17 +48,19 @@ In the user interface, the video is literally the center of attention - the vide
 <br/>You can adjust the length of a video or audio element by clicking on the scissors icon of the element. This opens the cutting menu where you can enter the new start and/or end time. Click "Ok" to confirm the change, "Abbrechen" (cancel) to close the application without changing the times and "Zurücksetzen" (reset) to restore the original length of the video without closing the cutting menu.
 5. adjusting the effect length
 <br/>You can adjust the length of an effect element by moving the red highlighted borders to the left or right while holding down the left mouse button.
-6. watching the compiled video
+6. Change position
+<br/> Dragging a trackelement over another trackelement (thex have to be on the same track) will swap there position.
+7. watching the compiled video
 <br/>You can play the video by pressing the triangular Play button below the video field. If you click the button again, the video will pause. The square button to the left of the play button stops the video and resets it to the beginning. The double triangles to the left and right respectively are used to jump back and forward a few seconds. The double triangles with a line are used to jump forward or back by a whole video element. You can also jump to specific videos by clicking on the videos on the track. Swapping the position of videos, effects and audio on the track is possible with Drag&Drop. The icon with the two arrows forming a circle turns on or off the looping of the video.
-7. saving!
+8. saving!
 <br/>If you are satisfied with your video creation, you can save it with the floppy disk icon on the far left in the icon row below the video field. This will take a while (same time as watching it normally)!
 
 ## 6. technical project description
 technologies used: [to be edited]
 
 The central object of the architecture is the trackController. All requests to the individual tracks run through it, it can deliver the desired videos, audios and filters (current, previous, next, first) and let the playback jump to a specific point in time.
-<br/>For video and audio playback, there are the video and audio controllers, which respond to the events associated with media playback - that is, to the events fired by the buttons under the video field (play, pause, stop, fast-forward, rewind, skip forward or backward a video element, loop - but NOT save!). In addition, they also change the video and audio sources and control the volume.
-<br/>Each track (video, audio, effect) has its own editManager object. This manages the information of the elements located on the tracks, deals with adding and removing objects to/from the track and changing the order. It also highlights the currently played items and can return the correct item for certain criteria (time, index).
+<br/>For video and audio playback, there are the video and audio controllers, which respond to the events associated with media playback - that is, to the events fired by the buttons under the video field (play, pause, stop, fast-forward, rewind, skip forward or backward a video element, loop - but NOT save!). In addition, they also change the video and audio sources and control the volume. The trackController knows the other Controllers, while they only know the TrackController.
+<br/>Each track (video, audio, effect) has its own editManager object. This manages the information of the elements located on the tracks, deals with adding and removing objects to/from the track and changing the order. It also highlights the currently played items and can return the correct item for certain criteria (time, index). Other Controller acces the editManager over the trackController.
 <br/>The fileManager represents the file list and has access to the FileMap where all selected video and audio files are stored.
 The filterManager has access to the available filter types (know as "effects" on the user interface) and applies the current filter to the current video.
 <br/>The settingsManager processes and validates the entries in the crop menu and passes on the changed values for the currently edited element when "OK" or "Zurücksetzen" (reset) is pressed.
