@@ -36,6 +36,8 @@ In the user interface, the video is literally the center of attention - the vide
 3. `npm install`
 4. `npm start`
 
+Alternatively, just can visit the deployed website at [https://vima-mm.herokuapp.com/](https://vima-mm.herokuapp.com/).
+
 ## 5. user manual
 **Starting point:** you started the application with "npm start".
 1. uploading videos/audios
