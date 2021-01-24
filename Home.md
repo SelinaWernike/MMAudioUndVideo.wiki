@@ -51,12 +51,12 @@ In the user interface, the video is literally the center of attention - the vide
 6. Change position
 <br/> Dragging a trackelement over another trackelement (thex have to be on the same track) will swap there position.
 7. watching the compiled video
-<br/>You can play the video by pressing the triangular Play button below the video field. If you click the button again, the video will pause. The square button to the left of the play button stops the video and resets it to the beginning. The double triangles to the left and right respectively are used to jump back and forward a few seconds. The double triangles with a line are used to jump forward or back by a whole video element. You can also jump to specific videos by clicking on the videos on the track. Swapping the position of videos, effects and audio on the track is possible with Drag&Drop. The icon with the two arrows forming a circle turns on or off the looping of the video.
+<br/>You can play the video by pressing the triangular Play button below the video field. If you click the button again, the video will pause. The square button to the left of the play button stops the video and resets it to the beginning. The double triangles to the left and right respectively are used to jump back and forward a few seconds. The double triangles with a line are used to jump forward or back by a whole video element. You can also jump to specific videos by clicking on the videos on the track. The icon with the two arrows forming a circle turns on or off the looping of the video.
 8. saving!
 <br/>If you are satisfied with your video creation, you can save it with the floppy disk icon on the far left in the icon row below the video field. This will take a while (same time as watching it normally)!
 
 ## 6. technical project description
-technologies used: [to be edited]
+**technologies used:** The technologies used for this project are JavaScript, HTML5 and CSS3.
 
 The central object of the architecture is the trackController. All requests to the individual tracks run through it, it can deliver the desired videos, audios and filters (current, previous, next, first) and let the playback jump to a specific point in time.
 <br/>For video and audio playback, there are the video and audio controllers, which respond to the events associated with media playback - that is, to the events fired by the buttons under the video field (play, pause, stop, fast-forward, rewind, skip forward or backward a video element, loop - but NOT save!). In addition, they also change the video and audio sources and control the volume. The trackController knows the other Controllers, while they only know the TrackController.
