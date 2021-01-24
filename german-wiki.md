@@ -36,6 +36,8 @@ Farblich wurde sich primär für dunkle Grautöne entschieden, mit hellem Grau f
 3. `npm install`
 4. `npm start`
 
+Alternativ wurde die Website unter [https://vima-mm.herokuapp.com/](https://vima-mm.herokuapp.com/) bereitsgestellt.
+
 ## 5. Bedienungsanleitung
 **Ausgangspunkt:** man hat die Anwendung mit „npm start“ gestartet.
 1. Videos/Audios hochladen
